@@ -5,7 +5,7 @@ Hands-on Microsoft Azure projects, enterprise infrastructure labs, AZ-104 admini
 
 Welcome to my Microsoft Azure hands-on learning and project portfolio.
 
-I’m an IT Infrastructure and Cloud Engineer with 8+ years of experience supporting enterprise IT environments across the UAE, Qatar, and India.. I am building practical expertise in Microsoft Azure administration, cloud infrastructure, enterprise architecture, security, governance, and disaster recovery.
+I’m an IT Infrastructure and Cloud Engineer with 8+ years of experience supporting enterprise IT environments across the UAE, Qatar, and India. I am building practical expertise in Microsoft Azure administration, cloud infrastructure, enterprise architecture, security, governance, and disaster recovery.
 
 ## Certifications
 
