@@ -28,18 +28,18 @@ I am an IT Infrastructure and Support Engineer with 8+ years of experience acros
 
 ## Azure Enterprise Projects
 
-| Project No. | Project Name | Description |
+| Project No. | Project Name | Main Skills |
 |:---:|---|---|
-| Project 01 | **Secure Azure Enterprise Network** | Design and implement a secure Azure enterprise network infrastructure. |
-| Project 02 | **Enterprise Virtual Machines and Compute** | Deploy and manage enterprise virtual machines and compute resources. |
-| Project 03 | **Advanced Azure Networking and Traffic Management** | Implement advanced networking, load balancing, and traffic management solutions. |
-| Project 04 | **Enterprise Identity and Governance** | Configure Microsoft Entra ID, RBAC, Azure Policy, and identity governance. |
-| Project 05 | **Enterprise Azure Security Architecture** | Design enterprise security using Microsoft Defender for Cloud, Key Vault, and Zero Trust principles. |
-| Project 06 | **Enterprise Storage Solutions** | Implement scalable and secure Azure storage solutions. |
-| Project 07 | **Enterprise Database Architecture** | Design and deploy enterprise database solutions using Azure SQL and Cosmos DB. |
-| Project 08 | **Azure Monitoring and Operations** | Configure Azure Monitor, Log Analytics, alerts, and operational monitoring. |
-| Project 09 | **Enterprise Backup and Disaster Recovery** | Implement Azure Backup, Site Recovery, and disaster recovery strategies. |
-| Project 10 | **Complete Azure Enterprise Landing Zone and Cloud Migration** | Design an enterprise Azure Landing Zone and implement cloud migration strategies. |
+| Project 01 | **Secure Azure Enterprise Network** |VNets, subnets, NSGs, peering . |
+| Project 02 | **Enterprise Virtual Machines and Compute** |Windows/Linux VMs, Bastion, availability . |
+| Project 03 | **Advanced Azure Networking and Traffic Management** |Firewall, WAF, Private Link, VPN . |
+| Project 04 | **Enterprise Identity and Governance** |Entra ID, RBAC, Policy, management groups . |
+| Project 05 | **Enterprise Azure Security Architecture** | Key Vault, Defender for Cloud. |
+| Project 06 | **Enterprise Storage Solutions** |Blob, Files, redundancy, lifecycle . |
+| Project 07 | **Enterprise Database Architecture** | Azure SQL, Cosmos DB. |
+| Project 08 | **Azure Monitoring and Operations** | Monitor, Log Analytics, KQL, alerts. |
+| Project 09 | **Enterprise Backup and Disaster Recovery** |Backup, ASR, RTO/RPO . |
+| Project 10 | **Complete Azure Enterprise Landing Zone and Cloud Migration** | Governance, networking, migration, Bicep. |
 
 
 
