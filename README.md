@@ -25,7 +25,7 @@ I am an IT Infrastructure and Support Engineer with 8+ years of experience acros
 
 ## Featured Enterprise Projects
 
-| Project | Description | Status |
+Project Description
 
 Project 01 – Secure Azure Enterprise Network
 Project 02 – Enterprise Virtual Machines and Compute
