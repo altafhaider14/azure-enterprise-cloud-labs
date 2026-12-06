@@ -26,10 +26,18 @@ I am an IT Infrastructure and Support Engineer with 8+ years of experience acros
 ## Featured Enterprise Projects
 
 | Project | Description | Status |
-|---|---|---|
-| Project 01 | Secure Azure Enterprise Network | In Progress |
-| Project 02 | Azure Landing Zone Implementation | Planned |
-| Project 03 | Azure Disaster Recovery Solution | Planned |
+
+Project 01 – Secure Azure Enterprise Network
+Project 02 – Enterprise Virtual Machines and Compute
+Project 03 – Advanced Azure Networking and Traffic Management
+Project 04 – Enterprise Identity and Governance
+Project 05 – Enterprise Azure Security Architecture
+Project 06 – Enterprise Storage Solutions
+Project 07 – Enterprise Database Architecture
+Project 08 – Azure Monitoring and Operations
+Project 09 – Enterprise Backup and Disaster Recovery
+Project 10 – Complete Azure Enterprise Landing Zone and Cloud Migration
+
 
 ## Learning & Documentation
 
