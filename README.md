@@ -27,16 +27,19 @@ I am an IT Infrastructure and Support Engineer with 8+ years of experience acros
 
 Project Description
 
-Project 01 – Secure Azure Enterprise Network
-Project 02 – Enterprise Virtual Machines and Compute
-Project 03 – Advanced Azure Networking and Traffic Management
-Project 04 – Enterprise Identity and Governance
-Project 05 – Enterprise Azure Security Architecture
-Project 06 – Enterprise Storage Solutions
-Project 07 – Enterprise Database Architecture
-Project 08 – Azure Monitoring and Operations
-Project 09 – Enterprise Backup and Disaster Recovery
-Project 10 – Complete Azure Enterprise Landing Zone and Cloud Migration
+
+roject	Title	Phase	Core Architectural Focus	Key Azure Services
+Project 01	Secure Azure Enterprise Network	Core Infrastructure	Hub-and-spoke topology, network segmentation, and perimeter security	Virtual Networks (VNets), VNet Peering, NSGs, Azure Firewall, Private Endpoints
+Project 02	Enterprise Virtual Machines and Compute	Core Infrastructure	Scalable, resilient compute and secure administrative access	Virtual Machine Scale Sets (VMSS), Availability Zones, Azure Bastion
+Project 03	Advanced Azure Networking and Traffic Management	Core Infrastructure	Global/regional load balancing and hybrid on-premises connectivity	Application Gateway (WAF), Azure Front Door, Traffic Manager, VPN / ExpressRoute
+Project 04	Enterprise Identity and Governance	Identity & Security	Organizational hierarchy, least-privilege access, and compliance guardrails	Management Groups, RBAC, Microsoft Entra ID (PIM, Conditional Access), Azure Policy
+Project 05	Enterprise Azure Security Architecture	Identity & Security	Centralized threat detection, secrets management, and DDoS mitigation	Microsoft Defender for Cloud, Microsoft Sentinel, Azure Key Vault, DDoS Protection
+Project 06	Enterprise Storage Solutions	Data & Storage	Redundant cloud storage, lifecycle tiering, and hybrid file synchronization	Azure Storage Accounts (Blob, Files), GRS/GZRS, Private Link, Azure File Sync
+Project 07	Enterprise Database Architecture	Data & Storage	High-availability relational and globally distributed NoSQL databases	Azure SQL Database (Failover Groups), Azure Database for PostgreSQL/MySQL, Cosmos DB
+Project 08	Azure Monitoring and Operations	Operations & Scale	Full-stack observability, log querying, and automated alerting	Azure Monitor, Log Analytics, Application Insights, KQL, Azure Workbooks
+Project 09	Enterprise Backup and Disaster Recovery	Operations & Scale	Business continuity, automated backups, and cross-region failover	Recovery Services Vault, Azure Backup, Azure Site Recovery (ASR)
+Project 10	Complete Azure Enterprise Landing Zone and Cloud Migration	Operations & Scale	End-to-end automated deployment and on-premises workload migration	Terraform / Bicep, Azure Landing Zones, Azure Migrate
+
 
 
 ## Learning & Documentation
